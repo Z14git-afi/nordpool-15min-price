@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nord Pool LT 15 min kainos</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; background: #f4f6f8; color: #102a43; }
+      h1 { margin-bottom: 0.5rem; }
+      .card { background: white; border-radius: 10px; padding: 1rem; box-shadow: 0 2px 8px rgba(16,42,67,.1); margin-bottom: 1rem; }
+      button { background: #0b7285; color: white; border: 0; border-radius: 8px; padding: .6rem 1rem; cursor: pointer; }
+      button:hover { background: #0a5f6f; }
+      table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+      th, td { border-bottom: 1px solid #d9e2ec; text-align: left; padding: .5rem; }
+      canvas { width: 100%; max-height: 260px; }
+      #error { color: #b00020; }
+    </style>
+  </head>
+  <body>
+    <h1>Nord Pool LT 15 min. kainos</h1>
+    <div class="card">
+      <button id="refreshBtn">Atnaujinti</button>
+      <p id="meta"></p>
+      <p id="error"></p>
+    </div>
+    <div class="card">
+      <canvas id="chart" width="1000" height="260"></canvas>
+    </div>
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>Pradžia</th>
+            <th>Pabaiga</th>
+            <th>Kaina (EUR/MWh)</th>
+          </tr>
+        </thead>
+        <tbody id="pricesBody"></tbody>
+      </table>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
